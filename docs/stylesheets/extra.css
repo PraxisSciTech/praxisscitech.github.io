@@ -1,0 +1,117 @@
+/* ==========================================================
+PRAXISSCI PROFESSIONAL DARK THEME
+========================================================== */
+
+html,
+body,
+.md-main,
+.md-content,
+.md-sidebar,
+.md-footer,
+.md-tabs {
+background-color: #000000 !important;
+}
+
+/* Header */
+
+.md-header {
+background-color: #0d1117 !important;
+border-bottom: 1px solid #1f2937 !important;
+box-shadow: none !important;
+}
+
+.md-tabs {
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid #1f2937;
+}
+
+/* Hide right TOC */
+
+.md-sidebar--secondary {
+display: none !important;
+}
+
+/* Centered Logo */
+
+.md-header__button.md-logo {
+display: none !important;
+}
+
+.md-content__inner::before {
+content: "";
+display: block;
+
+```
+width: 100%;
+max-width: 350px;
+height: 350px;
+
+margin: 0 auto 2rem auto;
+
+background-image: url("../assets/logo.png");
+background-repeat: no-repeat;
+background-position: center;
+background-size: contain;
+```
+
+}
+
+/* Typography */
+
+.md-typeset h1 {
+text-align: center;
+margin-bottom: 1rem;
+}
+
+.md-typeset h2 {
+border-bottom: 1px solid #1f2937;
+padding-bottom: 0.4rem;
+}
+
+/* Tabs */
+
+.md-tabs__link {
+padding: 0.3rem 1.4rem !important;
+border-radius: 40px;
+transition: all 0.2s ease;
+}
+
+.md-tabs__item--active .md-tabs__link {
+background: linear-gradient(
+135deg,
+#1e6091 0%,
+#144cc7 100%
+);
+
+```
+color: white !important;
+
+box-shadow: 0 0 8px rgba(20, 76, 199, 0.35);
+```
+
+}
+
+.md-tabs__link:hover {
+color: #4f8cff !important;
+}
+
+/* Navigation */
+
+.md-nav__link--active {
+color: #4f8cff !important;
+font-weight: 600;
+}
+
+/* Content Width */
+
+.md-grid {
+max-width: 1400px;
+}
+
+.ethics-box {
+    border-left: 5px solid #4f8cff;
+    background-color: rgba(79,140,255,0.08);
+    padding: 1rem 1.5rem;
+    margin: 2rem 0;
+    border-radius: 8px;
+}

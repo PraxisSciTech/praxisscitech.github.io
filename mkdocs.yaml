@@ -1,0 +1,44 @@
+site_name: PraxisSci Technical Solutions
+site_description: Scientific Software, Data Analysis, Research Support and Technical Consulting Services
+site_author: PraxisSci Team
+
+theme:
+  name: material
+  custom_dir: overrides
+  font:
+    text: Roboto
+    code: Roboto Mono
+  palette:
+    - scheme: slate
+      primary: black
+      accent: indigo
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+  
+  # Tarayıcı sekmesindeki küçük simge için logoyu tutuyoruz
+  favicon: assets/logo.png
+
+# Yazdığımız özel CSS dosyasını buraya bağlıyoruz
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+# Çift dilli Navigasyon Yapısı
+nav:
+  - '🇬🇧 English':
+    - 'Home': en/index.md
+    - 'Services': en/services.md
+    - 'The Team': en/team.md
+    - 'Contact': en/contact.md
+  - '🇹🇷 Türkçe':
+    - 'Ana Sayfa': tr/index.md
+    - 'Hizmetler': tr/services.md
+    - 'Ekibimiz': tr/team.md
+    - 'İletişim': tr/contact.md
