@@ -33,6 +33,7 @@ markdown_extensions:
 
 # Çift dilli Navigasyon Yapısı
 nav:
+  - Home: index.md
   - '🇬🇧 English':
     - 'Home': en/index.md
     - 'Services': en/services.md

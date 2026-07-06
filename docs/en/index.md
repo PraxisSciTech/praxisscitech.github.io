@@ -1,5 +1,7 @@
 # Combining Scientific Expertise with Technical Solutions
 
+> **Scientific Software • Data Analysis • Research Support • Technical Documentation • Grant Consulting**
+
 **PraxisSci Technical Solutions** is a specialized technical consultancy firm composed of expert academics. We provide scientific software development, scientific data analysis, technical documentation, and project consultancy services for universities, research institutes, R&D centers, and data-intensive organizations.
 
 Today, scientific and technological projects require more than just strong ideas; they rely on robust software, sustainable data infrastructures, professional documentation, and accurate analytical methods. PraxisSci supports the technical aspects of research and development processes by bringing all these essential needs under one roof.

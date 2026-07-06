@@ -1,5 +1,7 @@
 # Bilimsel Uzmanlık ile Teknik Çözümleri Bir Araya Getiriyoruz
 
+> **Bilimsel Yazılım • Veri Analizi • Araştırma Desteği • Teknik Dokümantasyon • Proje Danışmanlığı**
+
 **PraxisSci Technical Solutions**, üniversiteler, araştırma enstitüleri, Ar-Ge merkezleri ve yoğun veri çalışan kuruluşlar için bilimsel yazılım geliştirme, bilimsel veri analizi, teknik dokümantasyon ve proje danışmanlığı hizmetleri sunan, alanında uzmanlaşmış akademisyenlerden oluşan bir teknik danışmanlık şirketidir.
 
 Bilimsel ve teknolojik projeler günümüzde yalnızca güçlü fikirlere değil; güvenilir yazılımlara, sürdürülebilir veri altyapılarına, profesyonel dokümantasyona ve doğru analiz yöntemlerine ihtiyaç duymaktadır. PraxisSci, bu ihtiyaçları tek bir çatı altında bir araya getirerek araştırma ve geliştirme süreçlerinin teknik yönlerini destekler.
